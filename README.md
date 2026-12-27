@@ -10,8 +10,8 @@ DMG 有密碼保護，打開時要輸入密碼。密碼請向給你這個連結�
 
 ## 裡面有什麼
 
-- **Hi! Lighter.app**：Mac 版（Apple 晶片 M1 以後，macOS 13 以上）。
-- **iPhone-iPad/HiLighter.ipa**：iPhone 和 iPad 共用的安裝檔。
+- **Hi! Lighter.app**：Mac 版（Apple 晶片 M1 以後，macOS 13.3 以上）。
+- **iPhone-iPad/HiLighter.ipa**：iPhone 和 iPad 共用的安裝檔（iOS 16.4 以上）。
 - **iPhone-iPad/AltServer.app**：把 .ipa 裝進手機用的工具（AltStore 團隊的官方 1.8 版）。
 - **先看這裡 · 安裝說明.html**：安裝步驟，請先打開這個檔。
 
